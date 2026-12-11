@@ -8,10 +8,9 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Scripting/EmptyPHPWebPage.php to 
 -->
 <html>
     <footer>
-        <div>
-            <div></div>
-            <div class="pages">
-                <h3>Me retrouver</h3>
+        <div class="container-footer">
+            <div class="links">
+                <h3>Me contacter</h3>
                 <div class="link-pages">
                 <?= icon('mail') ?>
                     <a href="url">e-Mail</a>
@@ -26,6 +25,7 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Scripting/EmptyPHPWebPage.php to 
                 </div>
             </div>
         </div>
-        <p>© 2026 - <?php echo date("Y"); ?></p>
+        <p class="date">© 2026 - <?php echo date("Y"); ?></p>
     </footer>
 </html>
+    

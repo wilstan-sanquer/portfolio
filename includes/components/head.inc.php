@@ -18,5 +18,8 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Scripting/EmptyPHPWebPage.php to 
         <link rel="stylesheet" href="assets/styles/includes/footer.inc.css"/>
         <link rel="stylesheet" href="assets/styles/includes/head.inc.css"/>
         <link rel="stylesheet" href="assets/styles/includes/navBar.inc.css"/>
+        
+        <link rel="preconnect" href="https://fonts.bunny.net">
+        <link rel="stylesheet" href="https://fonts.bunny.net/css?family=Crimson+Pro:400,700|Inter:400,500,700">
     </head>
 </html>

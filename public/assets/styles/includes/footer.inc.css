@@ -6,3 +6,28 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to ed
     Author     : Wilstan Sanquer
 */
 
+footer {
+    border: 1px solid greenyellow;
+    padding: 15px;
+}
+
+.container-footer {
+    border: 1px solid red;
+}
+
+.links {
+    text-align: right;
+}
+
+.link-pages {
+    
+}
+
+.link-pages a {
+    text-decoration: none;
+    color: black;
+}
+
+.date {
+    text-align: center
+}
