@@ -1,9 +1,5 @@
 <!DOCTYPE html>
 <!--
-Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
-Click nbfs://nbhost/SystemFileSystem/Templates/Scripting/EmptyPHPWebPage.php to edit this template
--->
-<!--
     Author     : Wilstan Sanquer
 -->
 <html>
@@ -12,20 +8,23 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Scripting/EmptyPHPWebPage.php to 
             <div class="links">
                 <h3>Me contacter</h3>
                 <div class="link-pages">
-                <?= icon('mail') ?>
-                    <a href="url">e-Mail</a>
+                <?php echo icon('mail'); ?>
+                    <a href="<?php echo $email ?>">Par email</a>
                 </div>
                 <div class="link-pages">
-                    <?= icon('github') ?>
-                    <a href="url">Github</a>
+                    <?php echo icon('github'); ?>
+                    <a href="<?php echo $github ?>">Github</a>
                 </div>
                 <div class="link-pages">
-                    <?= icon('information') ?>
+                    <?php echo icon('linkedin'); ?>
+                    <a href="<?php echo $linkedin ?>">LinkedIn</a>
+                </div>
+                <div class="link-pages">
+                    <?php echo icon('information'); ?>
                     <a href="url">A propos</a>
                 </div>
             </div>
         </div>
-        <p class="date">© 2026 - <?php echo date("Y"); ?></p>
+        <p class="date">Copyright © 2026 - <?php echo date("Y"); ?> Wilstan Sanquer. Tous droits réservés</p>
     </footer>
 </html>
-    

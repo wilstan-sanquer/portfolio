@@ -1,33 +1,56 @@
-/*
-Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
-Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to edit this template
-*/
 /* 
     Author     : Wilstan Sanquer
 */
 
 footer {
-    border: 1px solid greenyellow;
+    background-color: #141D22;
     padding: 15px;
 }
 
 .container-footer {
-    border: 1px solid red;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.container-footer {
+    display: flex;
+    justify-content: flex-end;
 }
 
 .links {
-    text-align: right;
+    text-align: left;
+}
+
+.links h3 {
+    color: #F4F6F5;
 }
 
 .link-pages {
-    
+    display: grid;
+    grid-template-columns: 24px auto;
+    align-items: center;
+    column-gap: 12px;
+    margin-bottom: 12px;
+    color: #AAB8BD;
+}
+
+.link-pages:hover,
+.link-pages:focus-within {
+    color: #FF8A24;
 }
 
 .link-pages a {
+    color: inherit;
     text-decoration: none;
-    color: black;
+}
+
+.link-pages svg {
+    display: block;
+    width: 24px;
+    height: 24px;
 }
 
 .date {
+    color: #AAB8BD;
     text-align: center
 }

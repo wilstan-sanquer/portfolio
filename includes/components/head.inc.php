@@ -1,14 +1,12 @@
 <!DOCTYPE html>
-<!--
-Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
-Click nbfs://nbhost/SystemFileSystem/Templates/Scripting/EmptyPHPWebPage.php to edit this template
--->
+
 <!--
     Author     : Wilstan Sanquer
 -->
 <?php
-    require_once '../includes/components/icons.inc.php'; 
+    require_once '../includes/config/icons.inc.php'; 
     require_once '../includes/config/profil.inc.php'; 
+    require_once '../src/app/data/projets.php';
 ?>
 <html>
     <head>

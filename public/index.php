@@ -1,9 +1,5 @@
 <!DOCTYPE html>
 <!--
-Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
-Click nbfs://nbhost/SystemFileSystem/Templates/Project/PHP/PHPProject.php to edit this template
--->
-<!--
     Author     : Wilstan Sanquer
 -->
 <?php require_once '../includes/components/head.inc.php'; ?>
@@ -25,11 +21,11 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Project/PHP/PHPProject.php to edi
                 <div class="description">
                     <h3>Programmation</h3>
                     <p>
-                        J’aime programmer en Java et découvrir comment les langages fonctionnent. 
-                        Je m’intéresse aussi au C et je crée des sites web avec HTML, CSS et PHP, comme ce portfolio.
+                        J’aime programmer en <span class="accent">Java</span> et découvrir comment les langages fonctionnent. 
+                        Je m’intéresse aussi au <span>C</span> et je crée des sites web avec <span class="accent">HTML</span>, <span class="accent">CSS</span> et <span class="accent">PHP</span>, comme ce portfolio.
                     </p>
                     <p>
-                        Je travaille également sur un projet de concession automobile, 
+                        Je travaille également sur un <a href="url" class="souligne">projet de concession automobile</a>, 
                         réalisé en collaboration avec des élèves de l’école Adam-Joseph-Cüppers, en Allemagne. 
                         Ce projet me permet de développer mes compétences tout en travaillant en équipe.
                     </p>
@@ -41,16 +37,16 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Project/PHP/PHPProject.php to edi
                         et trouver l’origine d’un problème : c’est ce qui me plaît dans les réseaux.
                     </p>
                     <p>
-                        J’ai déjà créé et dépanné des réseaux. Chaque problème résolu m’aide à mieux comprendre 
+                        J’ai déjà <span class="accent">créé et dépanné des réseaux</span>. Chaque problème résolu m’aide à mieux comprendre 
                         comment les appareils et les services échangent des données.
                     </p>
                     
                     <h3>Administration système et serveurs</h3>
                     <p>
-                        Linux est un domaine qui me passionne. J’aime héberger mes projets web et mes outils sur mon Raspberry Pi,
+                        <span class="accent">Linux</span> est un domaine qui me passionne. J’aime héberger mes projets web et mes outils sur mon <span class="accent">Raspberry Pi</span>,
                         qui me sert de serveur personnel.
                     </p>
-                    <p>Je crée aussi des scripts Shell pour automatiser certaines tâches et mieux gérer mon serveur.
+                    <p>Je crée aussi des <a href="<?php echo repos('scripts-shell'); ?>" class="souligne" target="_blank">scripts Shell</a> pour automatiser certaines tâches et mieux gérer mon serveur.
                         Découvrir comment un service fonctionne de bout en bout, de sa configuration jusqu’à son hébergement,
                         me motive à continuer d’apprendre.
                     </p>

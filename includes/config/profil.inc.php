@@ -15,4 +15,5 @@ $entreprise = "Saint félix la salle";
 //Liens vers mes profils professionnels
 $github = "https://github.com/wilstan-sanquer";
 $linkedin = "https://www.linkedin.com/in/wilstan-sanquer/";
+$email = "mailto:$mail"
 ?>
