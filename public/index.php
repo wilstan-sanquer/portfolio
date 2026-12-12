@@ -22,10 +22,10 @@
                     <h3>Programmation</h3>
                     <p>
                         J’aime programmer en <span class="accent">Java</span> et découvrir comment les langages fonctionnent. 
-                        Je m’intéresse aussi au <span>C</span> et je crée des sites web avec <span class="accent">HTML</span>, <span class="accent">CSS</span> et <span class="accent">PHP</span>, comme ce portfolio.
+                        Je m’intéresse aussi au <span>C</span> et je crée des sites web avec <span class="accent">HTML</span>, <span class="accent">CSS</span> et <span class="accent">PHP</span>, comme ce <a href="<?php echo repos('portfolio')?>" class="souligne" target="_blank">portfolio</a>.
                     </p>
                     <p>
-                        Je travaille également sur un <a href="url" class="souligne">projet de concession automobile</a>, 
+                        Je travaille également sur un <a href="<?php echo repos('cuppersAutomotive')?>" class="souligne" target="_blank">projet de concession automobile</a>, 
                         réalisé en collaboration avec des élèves de l’école Adam-Joseph-Cüppers, en Allemagne. 
                         Ce projet me permet de développer mes compétences tout en travaillant en équipe.
                     </p>
