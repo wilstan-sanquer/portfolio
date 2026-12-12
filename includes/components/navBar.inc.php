@@ -4,9 +4,9 @@
 -->
 <nav>
     <div class="menu">
-        <a href="url">Accueil</a>
-        <a href="url">À propos</a>
-        <a href="url">Projets</a>
-        <a href="url">Contact</a>
+        <a href="url"><?= icon('home') ?><span>Accueil</span></a>
+        <a href="url"><?= icon('information') ?><span>À propos</span></a>
+        <a href="url"><?= icon('projets') ?><span>Projets</span></a>
+        <a href="url"><?= icon('contact') ?><span>Contact</span></a>
     </div>
 </nav>

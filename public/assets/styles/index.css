@@ -55,7 +55,8 @@ h3 {
 .container-a-propos {
     display: flex;
     justify-content: space-between;
-    padding: 15px 40px  ;
+    padding: 80px 40px  ;
+    border: 1px solid red;
 }
 
 .container-a-propos h2 {
