@@ -1,8 +1,7 @@
-/* 
-    Author     : Wilstan Sanquer
-*/
-
 nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
     position: absolute;
     top: 0;
     left: 0;
@@ -14,11 +13,12 @@ nav {
 
 .menu {
     display: flex;
-    justify-content: flex-start;
+    align-items: center;
     gap: 30px;
 }
 
-.menu a {
+.menu a,
+.contact a {
     display: flex;
     align-items: center;
     gap: 8px;
@@ -27,11 +27,14 @@ nav {
 }
 
 .menu a:hover,
-.menu a:focus-visible {
+.menu a:focus-visible,
+.contact a:hover,
+.contact a:focus-visible {
     color: #FF8A24;
 }
 
-.menu svg {
+.menu svg,
+.contact svg {
     display: block;
     width: 20px;
     height: 20px;
