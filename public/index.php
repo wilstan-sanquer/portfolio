@@ -60,11 +60,6 @@
                 <div></div>
             </div>
         </section>
-        <section class="contact">
-            <div class="container-contact">
-                
-            </div>
-        </section>
         <?php require_once '../includes/components/footer.inc.php'; ?>
     </body>
 </html>

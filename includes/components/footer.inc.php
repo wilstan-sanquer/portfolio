@@ -23,6 +23,10 @@
                     <?php echo icon('information'); ?>
                     <a href="url">A propos</a>
                 </div>
+                <div class="link-pages">
+                    <?php echo icon('projets'); ?>
+                    <a href="projets.php">Mes projets</a>
+                </div>
             </div>
         </div>
         <p class="date">Copyright © 2026 - <?php echo date("Y"); ?> Wilstan Sanquer. Tous droits réservés</p>
