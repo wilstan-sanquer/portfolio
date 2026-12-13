@@ -15,3 +15,17 @@ function repos(string $name): string
     return $repos[$name] ?? '';
 }
 
+function imagesProjets(string $name): string
+{
+    $images = [
+        'portfolio' => '',
+        'scripts-shell' => '',
+        'cuppersAutomotive' => '',
+        'oms' => 'assets/images/projets/oms.png',
+        'bento' => 'assets/images/projets/bento.png',
+        'java-books' => '',
+        'rust-calc' => '',
+    ];
+    
+    return $images[$name] ?? '';
+}

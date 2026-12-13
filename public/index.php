@@ -22,7 +22,7 @@
                     <h3>Programmation</h3>
                     <p>
                         J’aime programmer en <span class="accent">Java</span> et découvrir comment les langages fonctionnent. 
-                        Je m’intéresse aussi au <span>C</span> et je crée des sites web avec <span class="accent">HTML</span>, <span class="accent">CSS</span> et <span class="accent">PHP</span>, comme ce <a href="<?php echo repos('portfolio')?>" class="souligne" target="_blank">portfolio</a>.
+                        Je m’intéresse aussi au <span class="accent">C</span> et je crée des sites web avec <span class="accent">HTML</span>, <span class="accent">CSS</span> et <span class="accent">PHP</span>, comme ce <a href="<?php echo repos('portfolio')?>" class="souligne" target="_blank">portfolio</a>.
                     </p>
                     <p>
                         Je travaille également sur un <a href="<?php echo repos('cuppersAutomotive')?>" class="souligne" target="_blank">projet de concession automobile</a>, 
@@ -55,9 +55,15 @@
         </section>
         <section class="projets">
             <div class="container-projets">
-                <div></div>
-                <div></div>
-                <div></div>
+                <h2>Projets sélectionnés</h2>
+                <div class="grid-projets">
+                    <div class="projet">
+                        <img src="src" alt="projet 1"/>
+                    </div>
+                    <div class="projet">
+                        <img src="src" alt="projet 2"/>
+                    </div>
+                </div>
             </div>
         </section>
         <?php require_once '../includes/components/footer.inc.php'; ?>
