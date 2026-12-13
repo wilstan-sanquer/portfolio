@@ -11,7 +11,7 @@
 <html>
     <head>
         <meta charset="UTF-8">
-        <title>Wilstan Portfolio</title>
+        <title></title>
         <link rel="stylesheet" href="assets/styles/index.css"/>
         <link rel="stylesheet" href="assets/styles/includes/footer.inc.css"/>
         <link rel="stylesheet" href="assets/styles/includes/head.inc.css"/>

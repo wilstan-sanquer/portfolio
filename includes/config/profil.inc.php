@@ -9,7 +9,7 @@
 $nom = "Sanquer";
 $prenom = "Wilstan";
 $mail = "wilstan.sanquer@outlook.fr";
-$poste = "Etudiant BTS CIEL";
+$poste = "Etudiant en BTS CIEL";
 $entreprise = "Saint félix la salle";
 
 //Liens vers mes profils professionnels

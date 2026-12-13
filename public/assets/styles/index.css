@@ -55,10 +55,11 @@ h3 {
 .container-a-propos {
     display: flex;
     justify-content: space-between;
-    padding: 80px 40px  ;
+    padding: 80px 40px;
 }
 
-.container-a-propos h2 {
+.container-a-propos h2,
+.container-projets h2 {
     color: #F4F6F5;
 }
 
@@ -82,4 +83,20 @@ h3 {
 .souligne {
     text-decoration: underline;
     color: #F4F6F5;
+}
+
+.container-projets {
+    padding: 80px 40px;
+}
+
+.grid-projets {
+    display: flex;
+    gap: 20px;
+}
+
+.grid-projets img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 15px;    
 }
