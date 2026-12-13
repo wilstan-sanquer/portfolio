@@ -29,3 +29,15 @@ function imagesProjets(string $name): string
     
     return $images[$name] ?? '';
 }
+
+function linksProjets(string $name): string
+{
+    $links = [
+        'portfolio' => 'http://wilstan.alwaysdata.net/',
+        'cuppersAutomotive' => '',
+        'oms' => 'https://ciel.campus-sfls.fr/2627/oms/a1/frontend/index.php',
+        'bento' => 'https://wilstan-sanquer.vercel.app/',
+    ];
+    
+    return $links[$name] ?? '';
+}

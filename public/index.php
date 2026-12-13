@@ -58,12 +58,12 @@
                 <h2>Projets sélectionnés</h2>
                 <div class="grid-projets">
                     <div class="projet">
-                        <a href="url">
+                        <a href="<?php echo linksProjets('bento'); ?>" target="_blank">
                             <img src="<?php echo imagesProjets('bento'); ?>" alt="projet 1"/>
                         </a>
                     </div>
                     <div class="projet">
-                        <a href="url">
+                        <a href="<?php echo linksProjets('oms'); ?>" target="_blank">
                             <img src="<?php echo imagesProjets('oms'); ?>" alt="projet 2"/>
                         </a>
                     </div>

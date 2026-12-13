@@ -61,6 +61,7 @@ h3 {
 .container-a-propos h2,
 .container-projets h2 {
     color: #F4F6F5;
+    font-size: 2rem;
 }
 
 .description {
