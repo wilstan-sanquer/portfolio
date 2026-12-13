@@ -13,6 +13,8 @@
         <meta charset="UTF-8">
         <title><?php echo $nom ?> <?php echo $prenom ?> - <?php echo $poste ?>, <?php echo $localisation ?></title>
         <link rel="stylesheet" href="assets/styles/index.css"/>
+        <link rel="stylesheet" href="assets/styles/a-propos.css"/>
+        <link rel="stylesheet" href="assets/styles/mes-projets.css"/>
         <link rel="stylesheet" href="assets/styles/includes/footer.inc.css"/>
         <link rel="stylesheet" href="assets/styles/includes/head.inc.css"/>
         <link rel="stylesheet" href="assets/styles/includes/navBar.inc.css"/>

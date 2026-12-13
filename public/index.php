@@ -70,21 +70,27 @@
                         <h3>Bento - ancien portfolio (2026)</h3>
                     </div>
                     <div class="projet">
-                        <a href="<?php echo linksProjets('oms'); ?>" target="_blank">
-                            <img src="<?php echo imagesProjets('oms'); ?>" alt="projet 3"/>
+                        <a href="<?php echo linksProjets('cuppersAutomotive'); ?>" target="_blank">
+                            <img src="<?php echo imagesProjets('cuppersAutomotive'); ?>" alt="projet 3"/>
                         </a>
-                        <h3>Office Municipal des Sports (2026)</h3>
+                        <h3>Cüppers Automotive (2026)</h3>
                     </div>
                 </div>
                 <h2>Plus de projets</h2>
                 <div class="grid-other-projets">
+                    <div class="other-projet">
+                        <img src="<?php echo skill('php'); ?>" alt="php"/>
+                        <div>
+                            <a href="<?php echo repos('oms'); ?>" target="_blank"><h3>Office Municipal des Sports</h3></a>
+                            <p>Plateforme web et système d’inventaire pour concessionnaires de voitures de sport.</p>
+                        </div>
+                    </div>
                     <div class="other-projet">
                         <img src="<?php echo skill('java'); ?>" alt="java"/>
                         <div>
                             <a href="<?php echo repos('java-books'); ?>" target="_blank"><h3>Java-Books</h3></a>
                             <p>Mon premier projet Java : un gestionnaire de bibliothèque en CLI.</p>
                         </div>
-                        
                     </div>
                     <div class="other-projet">
                         <img src="<?php echo skill('rust'); ?>" alt="rust"/>

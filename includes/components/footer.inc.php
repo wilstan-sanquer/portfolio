@@ -21,7 +21,7 @@
                 </div>
                 <div class="link-pages">
                     <?php echo icon('information'); ?>
-                    <a href="url">A propos</a>
+                    <a href="a-propos.php">A propos</a>
                 </div>
                 <div class="link-pages">
                     <?php echo icon('projets'); ?>

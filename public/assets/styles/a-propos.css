@@ -1,0 +1,13 @@
+/*
+    Author     : Wilstan Sanquer
+*/
+
+.description-a-propos {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 40%;
+    padding-right: 30%;
+    color: #AAB8BD;
+    text-align: justify;
+}

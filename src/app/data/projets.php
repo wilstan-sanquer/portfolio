@@ -19,12 +19,9 @@ function imagesProjets(string $name): string
 {
     $images = [
         'portfolio' => 'assets/images/projets/portfolio.png',
-        'scripts-shell' => '',
-        'cuppersAutomotive' => '',
+        'cuppersAutomotive' => 'assets/images/projets/cuppersAutomotive.png',
         'oms' => 'assets/images/projets/oms.png',
         'bento' => 'assets/images/projets/bento.png',
-        'java-books' => '',
-        'rust-calc' => '',
     ];
     
     return $images[$name] ?? '';
