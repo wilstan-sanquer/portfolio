@@ -18,7 +18,7 @@ function repos(string $name): string
 function imagesProjets(string $name): string
 {
     $images = [
-        'portfolio' => '',
+        'portfolio' => 'assets/images/projets/portfolio.png',
         'scripts-shell' => '',
         'cuppersAutomotive' => '',
         'oms' => 'assets/images/projets/oms.png',

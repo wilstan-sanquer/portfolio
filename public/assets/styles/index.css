@@ -93,6 +93,7 @@ h3 {
 .grid-projets {
     display: flex;
     gap: 20px;
+    margin-bottom: 80px;
 }
 
 .grid-projets img {
@@ -100,4 +101,43 @@ h3 {
     width: 100%;
     height: auto;
     border-radius: 15px;    
+}
+
+.grid-projets img:hover {
+    border: 2px solid #FF8A24;
+}
+
+.grid-other-projets {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.projet h3 {
+    font-size: 25px;
+    color: #F4F6F5;
+    margin-left: 20px;
+}
+
+.other-projet {
+    display: flex;
+    gap: 20px;
+}
+
+.other-projet a {
+    text-decoration: none;
+}
+
+.other-projet a:hover,
+.other-projet h3:hover {
+    text-decoration: underline;
+    color: #FF8A24;
+}
+
+.other-projet h3 {
+    color: #F4F6F5;
+}
+
+.other-projet p {
+    color: #AAB8BD;
 }

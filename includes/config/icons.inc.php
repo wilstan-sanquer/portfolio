@@ -16,3 +16,20 @@ function icon(string $name): string
     
     return $icons[$name] ?? '';
 }
+
+function skill(string $name): string
+{
+    $skills = [
+        'java' => 'java',
+        'rust' => 'rust',
+        'php' => 'php',
+        'linux' => 'linux',
+        'bash' => 'bash',
+    ];
+
+    if (!isset($skills[$name])) {
+        return '';
+    }
+
+    return 'https://skillicons.dev/icons?i=' . $skills[$name];
+}

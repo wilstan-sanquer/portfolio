@@ -9,15 +9,15 @@
                 <h3>Me contacter</h3>
                 <div class="link-pages">
                 <?php echo icon('mail'); ?>
-                    <a href="<?php echo $email ?>">Par email</a>
+                    <a href="<?php echo $email ?>" target="_blank">Par email</a>
                 </div>
                 <div class="link-pages">
                     <?php echo icon('github'); ?>
-                    <a href="<?php echo $github ?>">Github</a>
+                    <a href="<?php echo $github ?>" target="_blank">Github</a>
                 </div>
                 <div class="link-pages">
                     <?php echo icon('linkedin'); ?>
-                    <a href="<?php echo $linkedin ?>">LinkedIn</a>
+                    <a href="<?php echo $linkedin ?>" target="_blank">LinkedIn</a>
                 </div>
                 <div class="link-pages">
                     <?php echo icon('information'); ?>
@@ -25,7 +25,7 @@
                 </div>
                 <div class="link-pages">
                     <?php echo icon('projets'); ?>
-                    <a href="projets.php">Mes projets</a>
+                    <a href="mes-projets.php">Mes projets</a>
                 </div>
             </div>
         </div>

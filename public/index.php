@@ -58,14 +58,47 @@
                 <h2>Projets sélectionnés</h2>
                 <div class="grid-projets">
                     <div class="projet">
-                        <a href="<?php echo linksProjets('bento'); ?>" target="_blank">
-                            <img src="<?php echo imagesProjets('bento'); ?>" alt="projet 1"/>
+                        <a href="<?php echo linksProjets('portfolio'); ?>" target="_blank">
+                            <img src="<?php echo imagesProjets('portfolio'); ?>" alt="projet 1"/>
                         </a>
+                        <h3>Portfolio (2026 - <?php echo date("Y"); ?>)</h3>
+                    </div>
+                    <div class="projet">
+                        <a href="<?php echo linksProjets('bento'); ?>" target="_blank">
+                            <img src="<?php echo imagesProjets('bento'); ?>" alt="projet 2"/>
+                        </a>
+                        <h3>Bento - ancien portfolio (2026)</h3>
                     </div>
                     <div class="projet">
                         <a href="<?php echo linksProjets('oms'); ?>" target="_blank">
-                            <img src="<?php echo imagesProjets('oms'); ?>" alt="projet 2"/>
+                            <img src="<?php echo imagesProjets('oms'); ?>" alt="projet 3"/>
                         </a>
+                        <h3>Office Municipal des Sports (2026)</h3>
+                    </div>
+                </div>
+                <h2>Plus de projets</h2>
+                <div class="grid-other-projets">
+                    <div class="other-projet">
+                        <img src="<?php echo skill('java'); ?>" alt="java"/>
+                        <div>
+                            <a href="<?php echo repos('java-books'); ?>" target="_blank"><h3>Java-Books</h3></a>
+                            <p>Mon premier projet Java : un gestionnaire de bibliothèque en CLI.</p>
+                        </div>
+                        
+                    </div>
+                    <div class="other-projet">
+                        <img src="<?php echo skill('rust'); ?>" alt="rust"/>
+                        <div>
+                            <a href="<?php echo repos('rust-calc'); ?>" target="_blank"><h3>Rust-Calc</h3></a>
+                            <p>Mon premier projet Rust : une calculatrice en CLI.</p>
+                        </div>
+                    </div>
+                    <div class="other-projet">
+                        <img src="<?php echo skill('bash'); ?>" alt="shell"/>
+                        <div>
+                            <a href="<?php echo repos('scripts-shell'); ?>" target="_blank"><h3>Scripts-Shell</h3></a>
+                            <p>Scripts shell pour la maintenance et l’administration Linux.</p>
+                        </div>
                     </div>
                 </div>
             </div>
